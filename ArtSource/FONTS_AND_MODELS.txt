@@ -1,0 +1,27 @@
+First route art / 16 November 2026
+
+Boris_Workshop.blend contains editable original meshes for the depot, forest
+station, tracked cabin, crane, cargo, trees, logs, rocks, lamps and small props.
+build_boris_art.py regenerates the workshop and FBX files with Blender 5.1.
+The FBX files are imported by the Unity project; the saved Zapolyarye scene
+contains the final object placement. Rebuilding the player uses that scene.
+
+Cabin fonts, bundled in Assets/Resources/Fonts:
+- PanelSans.ttf: IBM Plex Sans Condensed Medium
+- PanelMono.ttf: IBM Plex Mono Medium
+Both retain Cyrillic. The font files themselves are unmodified; only filenames
+were shortened for Resources.Load. Licensed under SIL Open Font License 1.1.
+Original license texts are next to the fonts (OFL-Sans.txt and OFL-Mono.txt).
+
+Official upstream sources:
+https://github.com/google/fonts/tree/main/ofl/ibmplexsanscondensed
+https://github.com/google/fonts/tree/main/ofl/ibmplexmono
+https://www.ibm.com/design/language/typography/typeface/
+
+Control pictograms are drawn by CabinGlyph in the project, without a separate
+icon package. No third-party model pack is required.
+
+Visual QA: runtime renders of all 17 model families from front, back, left,
+right, above, below and two oblique views. Scene inspection also uses bright
+temporary lighting, which is removed before the normal night game starts.
+Review cameras run only with --smoke-test.
